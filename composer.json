@@ -1,5 +1,5 @@
 {
-  "name": "muradcade/peek",
+  "name": "muradcade/laravel_peek",
   "description": "Send debug output from Laravel/PHP to the Peek desktop app",
   "type": "library",
   "license": "MIT",
@@ -7,10 +7,10 @@
   "authors": [
     { "name": "Murad Cade" }
   ],
-  "homepage": "https://github.com/muradcade/peek",
+  "homepage": "https://github.com/muradcade/laravel_peek",
   "support": {
-    "issues": "https://github.com/muradcade/peek/issues",
-    "source": "https://github.com/muradcade/peek"
+    "issues": "https://github.com/muradcade/laravel_peek/issues",
+    "source": "https://github.com/muradcade/laravel_peek"
   },
   "require": {
     "php": "^8.0",

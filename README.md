@@ -39,7 +39,7 @@ Peek is fire-and-forget: if the Peek app is closed, your application keeps runni
 Install as a development dependency:
 
 ```bash
-composer require --dev muradcade/peek
+composer require --dev muradcade/laravel_peek
 ```
 
 The service provider and helper functions are registered automatically through Laravel package auto-discovery. No further setup is needed.
